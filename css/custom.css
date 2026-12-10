@@ -1,0 +1,40 @@
+<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\css\APlayer.min.css"><script src="\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\js\Meting.min.js"></script>/* 自定义图标与联系页样式 */
+i.icon-wechat:before, i.icon-chat:before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-mask) center / contain no-repeat;
+  mask: var(--icon-mask) center / contain no-repeat;
+}
+i.icon-wechat:before { --icon-mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZD0nTTguNjkxIDIuMTg4QzMuODkxIDIuMTg4IDAgNS40NzYgMCA5LjUzYzAgMi4yMTIgMS4xNyA0LjIwMyAzLjAwMiA1LjU1YS41OS41OSAwIDAgMSAuMjEzLjY2NWwtLjM5IDEuNDhjLS4wMTkuMDctLjA0OC4xNDEtLjA0OC4yMTMgMCAuMTYzLjEzLjI5NS4yOS4yOTVhLjMyNi4zMjYgMCAwIDAgLjE2Ny0uMDU0bDEuOTAzLTEuMTE0YS44NjQuODY0IDAgMCAxIC43MTctLjA5OCAxMC4xNiAxMC4xNiAwIDAgMCAyLjgzNy40MDNjLjI3NiAwIC41NDMtLjAyNy44MTEtLjA1LS44NTctMi41NzguMTU3LTQuOTcyIDEuOTMyLTYuNDQ2IDEuNzAzLTEuNDE1IDMuODgyLTEuOTggNS44NTMtMS44MzgtLjU3Ni0zLjU4My00LjE5Ni02LjM0OC04LjU5Ni02LjM0OHpNNS43ODUgNS45OTFjLjY0MiAwIDEuMTYyLjUyOSAxLjE2MiAxLjE4YTEuMTcgMS4xNyAwIDAgMS0xLjE2MiAxLjE3OEExLjE3IDEuMTcgMCAwIDEgNC42MjMgNy4xN2MwLS42NTEuNTItMS4xOCAxLjE2Mi0xLjE4em01LjgxMyAwYy42NDIgMCAxLjE2Mi41MjkgMS4xNjIgMS4xOGExLjE3IDEuMTcgMCAwIDEtMS4xNjIgMS4xNzggMS4xNyAxLjE3IDAgMCAxLTEuMTYyLTEuMTc4YzAtLjY1MS41Mi0xLjE4IDEuMTYyLTEuMTh6bTUuMzQgMi44NjdjLTEuNzk3LS4wNTItMy43NDYuNTEyLTUuMjggMS43ODYtMS43MiAxLjQyOC0yLjY4NyAzLjcyLTEuNzggNi4yMi45NDIgMi40NTMgMy42NjYgNC4yMjkgNi44ODQgNC4yMjkuODI2IDAgMS42MjItLjEyIDIuMzYxLS4zMzZhLjcyMi43MjIgMCAwIDEgLjU5OC4wODJsMS41ODQuOTI2YS4yNzIuMjcyIDAgMCAwIC4xNC4wNDdjLjEzNCAwIC4yNC0uMTExLjI0LS4yNDcgMC0uMDYtLjAyMy0uMTItLjAzOC0uMTc3bC0uMzI3LTEuMjMzYS41ODIuNTgyIDAgMCAxLS4wMjMtLjE1Ni40OS40OSAwIDAgMSAuMjAxLS4zOThDMjMuMDI0IDE4LjQ4IDI0IDE2LjgyIDI0IDE0Ljk4YzAtMy4yMS0yLjkzMS01LjgzNy02LjY1Ni02LjA4OFY4Ljg5Yy0uMTM1LS4wMS0uMjctLjAyNy0uNDA3LS4wM3ptLTIuNTMgMy4yNzRjLjUzNSAwIC45NjkuNDQuOTY5Ljk4MmEuOTc2Ljk3NiAwIDAgMS0uOTY5Ljk4My45NzYuOTc2IDAgMCAxLS45NjktLjk4M2MwLS41NDIuNDM0LS45ODIuOTctLjk4MnptNC44NDQgMGMuNTM1IDAgLjk2OS40NC45NjkuOTgyYS45NzYuOTc2IDAgMCAxLS45NjkuOTgzLjk3Ni45NzYgMCAwIDEtLjk2OS0uOTgzYzAtLjU0Mi40MzQtLjk4Mi45NjktLjk4MnonLz48L3N2Zz4="); }
+i.icon-chat:before { --icon-mask: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZD0nTTIwIDJINGEyIDIgMCAwIDAtMiAydjE4bDQtNGgxNGEyIDIgMCAwIDAgMi0yVjRhMiAyIDAgMCAwLTItMnpNNyA5aDEwdjJIN1Y5em0wIDRoN3YySDd2LTJ6Jy8+PC9zdmc+"); }
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin: 24px 0 12px;
+}
+.contact-card {
+  flex: 1 1 260px;
+  max-width: 340px;
+  text-align: center;
+  padding: 22px 18px;
+  border-radius: 16px;
+  background: var(--card-bg, #fff);
+  border: 1px solid rgba(128, 128, 128, .18);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .06);
+}
+.contact-card h3 { margin: 0 0 14px; font-size: 1.2rem; }
+.contact-card img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f5f6f8;
+}
+.contact-card p { margin: 14px 0 0; color: var(--font-color, #4c4948); font-size: .95rem; }
+.contact-tip { text-align: center; color: #999; font-size: .85rem; }
